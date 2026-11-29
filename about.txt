@@ -1,6 +1,6 @@
 ============================================================
                     THE LOCKER HEIST
-         A Detective Game backed by OOP Principles
+         A Detective Game backed by OOP Principle
 ============================================================
 
 Developed By:
