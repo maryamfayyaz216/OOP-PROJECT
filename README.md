@@ -1,7 +1,5 @@
 # The Locker Heist
 
-## Work Distribution
-
 ### Dawood Khalid (25F-3060)
 
 - **Module 2:** Game Initialization
