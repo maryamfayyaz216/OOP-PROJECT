@@ -8,7 +8,7 @@ Developed By:
   Maryam |  25F-3099
 
 Course: CL1004 - Object Oriented Programming
-Section: SE 3A
+Section: SE 3B
 Semester: Fall 2026
 Lab Instructor: Mozab khan
 
